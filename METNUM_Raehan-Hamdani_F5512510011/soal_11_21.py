@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.21
 Diberikan matriks persegi A.
 Tulis satu perintah MATLAB untuk membuat matriks augmented

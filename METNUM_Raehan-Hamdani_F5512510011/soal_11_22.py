@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.22
 Tulis sistem persamaan berikut dalam bentuk matriks, lalu cari solusi,
 transpose, dan invers matriks koefisien.

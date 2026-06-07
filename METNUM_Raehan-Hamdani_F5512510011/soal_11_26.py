@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.26
 Buat program untuk metode Gauss-Seidel.
 Uji dengan sistem pada soal 11.11.

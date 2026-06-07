@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.17
 Diberikan:
 f(x,y) = 4 - y - 2x^2

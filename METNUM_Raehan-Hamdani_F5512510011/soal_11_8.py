@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.8
 Gunakan metode Gauss-Seidel untuk sistem pada 11.1 dengan:
 es = 5%

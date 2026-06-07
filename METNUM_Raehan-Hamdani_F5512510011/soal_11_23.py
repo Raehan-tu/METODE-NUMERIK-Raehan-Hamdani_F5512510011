@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.23
 Tentukan jumlah operasi untuk Thomas Algorithm.
 Buat data operasi terhadap n dari 2 sampai 20 dan bandingkan dengan eliminasi Gauss.

@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.11
 Gunakan Gauss-Seidel sampai percent relative error < es = 5%.
 

@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.24
 Buat program untuk menyelesaikan sistem tridiagonal dengan Thomas Algorithm.
 Uji menggunakan soal 11.1.

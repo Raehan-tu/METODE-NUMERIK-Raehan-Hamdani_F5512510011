@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.4
 Konfirmasikan validitas Cholesky Decomposition dari Example 11.2 dengan
 mengecek apakah hasil perkalian L dan L^T menghasilkan A.

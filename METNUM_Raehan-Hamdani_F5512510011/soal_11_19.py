@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.19
 Gunakan MATLAB atau Mathcad untuk menentukan spectral condition number
 dari matriks Hilbert 10 dimensi.

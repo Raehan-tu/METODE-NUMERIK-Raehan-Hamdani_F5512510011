@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.3
 Gunakan Thomas Algorithm untuk menyelesaikan sistem tridiagonal:
 

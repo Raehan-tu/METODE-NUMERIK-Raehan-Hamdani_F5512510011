@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.2
 Tentukan invers matriks untuk Example 11.1 berdasarkan LU Decomposition dan unit vector.
 

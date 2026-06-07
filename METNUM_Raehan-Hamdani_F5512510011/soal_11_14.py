@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.14
 Redraw Fig. 11.5 untuk kasus kemiringan garis 1 dan -1.
 Apa hasil penerapan Gauss-Seidel pada sistem seperti itu?

@@ -1,4 +1,9 @@
 """
+Raehan Hamdani
+F5512510011
+Teknik Informatika A
+Angkatan 2025
+
 SOAL 11.20
 Ulangi soal 11.19, tetapi untuk matriks Vandermonde 6 dimensi
 dengan nilai:
