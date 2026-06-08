@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.9
 Selesaikan dengan Gauss-Seidel sampai es = 5%:
@@ -11,6 +7,11 @@ Selesaikan dengan Gauss-Seidel sampai es = 5%:
 -3c1 + 18c2 - 6c3 = 1200
 -4c1 - c2 + 12c3 = 2350
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.9")
 print("Rumus iterasi:")

@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.24
 Buat program untuk menyelesaikan sistem tridiagonal dengan Thomas Algorithm.
@@ -14,6 +10,11 @@ b = diagonal utama
 c = diagonal atas
 d = vektor ruas kanan
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def thomas_algorithm(a, b, c, d):
     n = len(d)

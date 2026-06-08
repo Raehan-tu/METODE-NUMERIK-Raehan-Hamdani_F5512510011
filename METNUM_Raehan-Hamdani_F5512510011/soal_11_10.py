@@ -1,14 +1,15 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.10
 Ulangi soal 11.9, tetapi gunakan Jacobi Iteration.
 
 Pada Jacobi, nilai baru dihitung dari nilai lama semua variabel.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.10")
 print("Rumus Jacobi:")

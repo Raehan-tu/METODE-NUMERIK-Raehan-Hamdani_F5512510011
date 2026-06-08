@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.13
 Gunakan Gauss-Seidel:
@@ -19,6 +15,11 @@ x1 = (20 + x2 - 2x3)/8
 x2 = (38 + 2x1 - x3)/6
 x3 = (-34 + 3x1 + x2)/7
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def iterate(lam=None):
     es = 5.0

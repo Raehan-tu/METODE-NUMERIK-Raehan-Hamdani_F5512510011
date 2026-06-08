@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.18
 Perusahaan memproduksi transistor, resistor, dan computer chip.
@@ -22,6 +18,11 @@ T = transistor
 R = resistor
 C = chip
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.18")
 print("Sistem persamaan:")

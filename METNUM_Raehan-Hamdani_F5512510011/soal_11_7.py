@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.7
 Hitung Cholesky Decomposition dari:
@@ -14,6 +10,11 @@ A =
 
 Karena A adalah matriks diagonal, Cholesky-nya cukup akar diagonal.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.7")
 print("Matriks A memiliki diagonal: 9, 25, 4")

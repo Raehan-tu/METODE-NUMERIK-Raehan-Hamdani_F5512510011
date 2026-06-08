@@ -16,6 +16,11 @@ Aug = [A eye(size(A))]
 File Python ini dibuat untuk menjelaskan maksud soal tersebut
 dengan contoh angka, karena Python tidak menggunakan perintah MATLAB.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("=" * 70)
 print("SOAL 11.21")

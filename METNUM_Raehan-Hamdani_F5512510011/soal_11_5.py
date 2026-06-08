@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.5
 Selesaikan sistem simetris berikut dengan Cholesky Decomposition:
@@ -14,6 +10,11 @@ Selesaikan sistem simetris berikut dengan Cholesky Decomposition:
 Tujuan:
 Mencari a0, a1, dan a2.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import math
 

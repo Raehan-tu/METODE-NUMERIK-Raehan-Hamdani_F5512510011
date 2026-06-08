@@ -16,6 +16,11 @@ Membandingkan jumlah operasi antara:
 Kesimpulan utama:
 Thomas Algorithm jauh lebih efisien untuk sistem tridiagonal.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import matplotlib.pyplot as plt
 

@@ -1,9 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
-
 SOAL 11.17
 Diberikan:
 f(x,y) = 4 - y - 2x^2
@@ -11,6 +6,11 @@ g(x,y) = 8 - y^2 - 4x
 
 Cari pasangan x,y yang memenuhi f=0 dan g=0.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import math
 

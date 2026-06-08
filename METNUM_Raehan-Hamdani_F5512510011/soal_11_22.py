@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.22
 Tulis sistem persamaan berikut dalam bentuk matriks, lalu cari solusi,
@@ -12,6 +8,11 @@ transpose, dan invers matriks koefisien.
 4x2 + 7x3 + 30 = 0
 x1 - 7x3 = 40 - 3x2 + 5x1
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def gauss_jordan_solve(A, b):
     n = len(b)

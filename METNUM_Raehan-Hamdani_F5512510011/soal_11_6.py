@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.6
 Lakukan Cholesky Decomposition secara manual:
@@ -14,6 +10,11 @@ Lakukan Cholesky Decomposition secara manual:
 Tujuan:
 Mencari x1, x2, x3.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import math
 

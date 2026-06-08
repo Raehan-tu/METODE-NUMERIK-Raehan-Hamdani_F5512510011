@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.8
 Gunakan metode Gauss-Seidel untuk sistem pada 11.1 dengan:
@@ -14,6 +10,11 @@ Sistem:
 -0.4x1 + 0.8x2 - 0.4x3 = 25
 -0.4x2 + 0.8x3 = 105
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.8")
 print("Rumus iterasi tanpa relaksasi:")

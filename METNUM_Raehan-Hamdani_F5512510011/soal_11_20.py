@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.20
 Ulangi soal 11.19, tetapi untuk matriks Vandermonde 6 dimensi
@@ -12,6 +8,11 @@ x1=4, x2=2, x3=7, x4=10, x5=3, x6=5.
 Condition number kira-kira:
 1.4492 x 10^7
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import math
 

@@ -1,9 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
-
 SOAL 11.4
 Konfirmasikan validitas Cholesky Decomposition dari Example 11.2 dengan
 mengecek apakah hasil perkalian L dan L^T menghasilkan A.
@@ -15,6 +10,11 @@ Karena data Example 11.2 tidak tersedia pada PDF, file ini menunjukkan cara peng
 Prinsip:
 Jika A = L L^T, maka Cholesky Decomposition benar.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def transpose(M):
     return [list(row) for row in zip(*M)]

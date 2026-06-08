@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.11
 Gunakan Gauss-Seidel sampai percent relative error < es = 5%.
@@ -11,6 +7,11 @@ Gunakan Gauss-Seidel sampai percent relative error < es = 5%.
 -3x1 - 6x2 + 2x3 = -61.5
 x1 + x2 + 5x3 = -21.5
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.11")
 print("Rumus iterasi:")

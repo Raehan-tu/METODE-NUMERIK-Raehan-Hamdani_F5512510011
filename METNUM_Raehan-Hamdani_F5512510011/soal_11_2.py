@@ -1,9 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
-
 SOAL 11.2
 Tentukan invers matriks untuk Example 11.1 berdasarkan LU Decomposition dan unit vector.
 
@@ -24,6 +19,11 @@ A x3 = e3
 
 Kolom x1, x2, x3 menjadi A^-1.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def gauss_jordan_inverse(A):
     n = len(A)

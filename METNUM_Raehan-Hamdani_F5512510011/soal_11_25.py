@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.25
 Buat program untuk Cholesky Decomposition.
@@ -11,6 +7,11 @@ Uji dengan matriks pada soal 11.5.
 Cholesky:
 A = L L^T
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 import math
 

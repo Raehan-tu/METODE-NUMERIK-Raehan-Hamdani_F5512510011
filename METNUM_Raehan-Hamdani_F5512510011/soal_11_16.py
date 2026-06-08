@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.16
 Gunakan software untuk mendapatkan:
@@ -23,6 +19,11 @@ Bagian (b):
 
 Pada kedua kasus, semua x seharusnya 1.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def mat_vec(A, x):
     return [sum(A[i][j]*x[j] for j in range(len(x))) for i in range(len(A))]

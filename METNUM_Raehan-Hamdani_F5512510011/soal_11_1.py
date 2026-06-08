@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.1
 Selesaikan sistem tridiagonal berikut:
@@ -17,6 +13,12 @@ Mencari nilai x1, x2, dan x3.
 Metode:
 Di sini digunakan penyelesaian aljabar langsung dan juga dicek dengan substitusi.
 """
+
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.1")
 print("Diketahui:")

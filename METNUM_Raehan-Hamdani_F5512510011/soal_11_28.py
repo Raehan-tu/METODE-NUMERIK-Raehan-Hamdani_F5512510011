@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.28
 Selesaikan sistem pentadiagonal:
@@ -16,6 +12,11 @@ Selesaikan sistem pentadiagonal:
 Tujuan:
 Mencari x1 sampai x5.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 print("SOAL 11.28")
 print("Karena ruas kanan sama dengan jumlah baris jika semua x = 1,")

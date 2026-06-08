@@ -1,8 +1,4 @@
 """
-Raehan Hamdani
-F5512510011
-Teknik Informatika A
-Angkatan 2025
 
 SOAL 11.27
 Diberikan persamaan diferensial:
@@ -18,6 +14,11 @@ Delta x = 2
 
 Ubah menjadi sistem persamaan aljabar dan selesaikan.
 """
+print("Raehan Hamdani")
+print("F5512510011")
+print("Teknik Informatika A")
+print("Angkatan 2025")
+print()
 
 def solve_linear(A, b):
     n = len(b)
